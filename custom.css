@@ -1,0 +1,47 @@
+
+:root {
+  --accent: #d4c47a;
+}
+header.hero {
+  background: linear-gradient(180deg, rgba(32,32,32,.9), rgba(26,26,26,.95)), url('https://upload.wikimedia.org/wikipedia/commons/d/d3/Memorial_Luiz_Carlos_Prestes_%28Porto_Alegre%2C_Brasil%29.jpg') center/cover no-repeat;
+  color: #e0d8a0;
+  padding: 4rem 1rem;
+  text-align: center;
+  border-bottom: 1px solid #333;
+}
+header.hero h1 {
+  font-size: clamp(1.6rem, 2.5vw + 1rem, 2.6rem);
+  margin: 0 0 .5rem;
+}
+header.hero p {
+  margin: 0;
+  opacity: .9;
+}
+
+.navbar .active { border-bottom: 2px solid var(--accent); }
+figure { margin: 0; }
+figure img { width: 100%; height: auto; display:block; border: 1px solid #333; }
+figcaption { font-size: .9rem; opacity: .85; padding: .5rem; text-align:center; }
+.carousel { position: relative; overflow: hidden; }
+.carousel .controls {
+  display:flex; gap:.5rem; justify-content:center; margin:.5rem 0;
+}
+.carousel button { min-width: 2.5rem; }
+.credit { font-size: .8rem; text-align:center; opacity:.8; }
+.grid { display:grid; gap:1rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.accordion summary { cursor: pointer; font-weight: bold; color: #e0d8a0; }
+.badge { display:inline-block; padding:.1rem .4rem; background:#2a2a2a; border:1px solid #444; border-radius:3px; margin-left:.5rem; }
+.table-wrap { overflow-x:auto; }
+footer { text-align:center; padding:2rem 1rem; border-top:1px solid #333; background:#111; }
+#backToTop {
+  position: fixed; right: 1rem; bottom: 1rem; z-index: 999;
+  display: none;
+}
+.notice {
+  border-left: 4px solid var(--accent); padding: .75rem 1rem; background: #202020; border: 1px solid #333; border-radius: 4px;
+}
+.small { font-size: .9rem; opacity: .9; }
+.kbd { padding:.1rem .3rem; border:1px solid #444; border-radius:3px; background:#1f1f1f; }
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
